@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.33.0, released 2026-11-16, 10 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,36 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.33\.0
+## Download v3\.44\.0
 
-Released 2026-11-16\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-04\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.33\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.33.0/Agent.Rung_3.33.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.33\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.33.0/Agent.Rung_3.33.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.33\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.33.0/Agent.Rung_3.33.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.44\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.44.0/Agent.Rung_3.44.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.44\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.44.0/Agent.Rung_3.44.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.44\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.44.0/Agent.Rung_3.44.0_x64_en-US.msi) |
 
-## What's new in v3\.33\.0
+## What's new in v3\.44\.0
 
 ### ✨ Features
-
-- **desktop**: name the maker, Panalogy Lab
-
-### 🐛 Fixes
-
-- **landing**: the MCP SDK card names no component
-
-_1 other change \(chores, docs, tests, refactors\)\._
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.44.0 · 2026-12-04 · 156 features, 52 fixes</summary>
-
-#### ✨ Features
 
 - **desktop**: install an update only after both signatures verify
 - **release**: one command makes the update key and places each half
@@ -196,7 +179,7 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **foresight**: the viewer's filter over findings
 - **panel**: lamps lit with no ring, a halo of their own colour
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - **web**: the overview map's rows share one height
 - **web**: space the overview map's two notes apart
@@ -251,15 +234,17 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **sidecar**: log lines carry sizes, not the owner's text
 - **plc**: a controller not connected is yellow or grey, never red
 
-#### Performance
+### Performance
 
 - **model**: extract in linear time, cap a rung at 64 KB
 
 _121 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.44.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
+
+## Earlier versions
 
 <details>
 <summary>v3.43.0 · 2026-11-18 · 2 features, 9 fixes</summary>
@@ -445,200 +430,20 @@ _2 other changes \(chores, docs, tests, refactors\)\._
 
 </details>
 
-## Earlier versions
-
 <details>
-<summary>v3.32.0 · 2026-11-16 · 3 features, 0 fixes</summary>
+<summary>v3.33.0 · 2026-11-16 · 1 feature, 1 fix</summary>
 
 #### ✨ Features
 
-- **landing**: group what Rung does by its value \(behavior 113\)
-- **landing**: design review, ownership and field trials \(behavior 113\)
-- **intro**: the slides say what Rung does for a system \(behavior 113\)
-
-_3 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.32.0)
-
-</details>
-
-<details>
-<summary>v3.31.0 · 2026-11-15 · 2 features, 0 fixes</summary>
-
-#### ✨ Features
-
-- **intro**: one vendor\-neutral intro, a trial notice \(behavior 111\)
-- **tour**: one first\-chat tour for desktop and web \(behavior 111\)
-
-_7 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.31.0)
-
-</details>
-
-<details>
-<summary>v3.30.0 · 2026-11-15 · 4 features, 3 fixes</summary>
-
-#### ✨ Features
-
-- **foresight**: the owner tunes foresight from its pane: interval, wakes, kinds, severity
-- **knowledge**: the engine log names what an answer cites
-- **knowledge**: an answer carries its section's citation as cites
-- **prompts**: evidence names the manual a knowledge entry cites
+- **desktop**: name the maker, Panalogy Lab
 
 #### 🐛 Fixes
 
-- **deps**: lock pillow 13\.0\.0, past its TIFF IFD advisory
-- **eval**: open /ws/user with a ticket, not ?token=
-- **engine**: drop the REST approve\-write route and update\_rule/3
+- **landing**: the MCP SDK card names no component
 
-_7 other changes \(chores, docs, tests, refactors\)\._
+_1 other change \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.30.0)
-
-</details>
-
-<details>
-<summary>v3.29.0 · 2026-11-13 · 8 features, 2 fixes</summary>
-
-#### ✨ Features
-
-- **sidecar**: read a Siemens CPU's mode from its OperatingMode
-- **knowledge**: fill the Siemens map from its five manuals
-- **mcp**: say a PLC tool takes the site's label too
-- **agents**: name a PLC by alias and the site's label
-- **scope**: resolve a PLC name by alias or the site's label
-- **knowledge**: refuse an oversized or undecodable map alone
-- **knowledge**: write the Siemens map's tables from its driver
-- **knowledge**: serve a second brand's map
-
-#### 🐛 Fixes
-
-- **release**: stop the relay on a TERM before its pid is kept
-- **release**: read the shipped bundle's version without plutil
-
-_2 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.29.0)
-
-</details>
-
-<details>
-<summary>v3.28.1 · 2026-11-12 · 0 features, 1 fix</summary>
-
-#### 🐛 Fixes
-
-- **ladder**: name a Siemens proposal by its network
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.28.1)
-
-</details>
-
-<details>
-<summary>v3.28.0 · 2026-11-12 · 3 features, 6 fixes</summary>
-
-#### ✨ Features
-
-- **desktop**: say when this computer is not linked to Rung
-- **prompts**: ask Siemens sites for LAD networks
-- **proposals**: check a Siemens LAD network, refuse its hand\-over
-
-#### 🐛 Fixes
-
-- **eval**: read the model guard's user\-word exception
-- **guard**: let a plant word its own rungs say pass the model guard
-- **desktop**: open a bridge on every sign\-in after a sign\-out
-- **runner**: declare and check function\-tool arguments by type
-- **coding**: keep every coding call's outputs in a turn
-- **release**: remove the work dir until it stays
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.28.0)
-
-</details>
-
-<details>
-<summary>v3.27.0 · 2026-11-11 · 8 features, 5 fixes</summary>
-
-#### ✨ Features
-
-- **shells**: take a Siemens block export \.zip
-- **shells**: head a LAD citation as network N
-- **foresight**: cite a Siemens network by number
-- **xref**: class LAD operands as reads or writes
-- **cite**: draw a LAD network as a rung
-- **logic**: store a Siemens \.zip as simaticml
-- **logic**: read Siemens LAD block exports
-- **release**: run the shipped sidecar if signed
-
-#### 🐛 Fixes
-
-- **release**: stop the sidecar before its dir goes
-- **release**: run copies the seat cannot write
-- **engine**: the refusals name the PLC bridge
-- **engine**: a refused PLC call names its state
-- **deps**: drop pycomm3 and pylogix pins
-
-_4 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.27.0)
-
-</details>
-
-<details>
-<summary>v3.26.0 · 2026-11-11 · 6 features, 1 fix</summary>
-
-#### ✨ Features
-
-- send scripts only to a sandboxed sidecar
-- **shells**: one code tab per output
-- **agent**: coding answers are outputs\[\]
-- declare an answer's outputs once
-- scripts read and write through rung
-- **sidecar**: run scripts in a WASI sandbox
-
-#### 🐛 Fixes
-
-- pending writes answer the caller's own
-
-_6 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.26.0)
-
-</details>
-
-<details>
-<summary>v3.25.0 · 2026-11-11 · 2 features, 0 fixes</summary>
-
-#### ✨ Features
-
-- the map's protocol tables are the driver's
-- **engine**: seed every brand's knowledge map
-
-_2 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.25.0)
-
-</details>
-
-<details>
-<summary>v3.24.0 · 2026-11-10 · 6 features, 1 fix</summary>
-
-#### ✨ Features
-
-- **engine**: read a missed IPv4 PLC directly
-- **sidecar**: AB, topology, SmartGuard on cip
-- **cip**: identity, backplane and SmartGuard
-- **cip**: writes, bit RMW and fragmented writes
-- **cip**: Logix list, templates, reads and MSP
-- **cip**: encapsulation, CPF and sessions
-
-#### 🐛 Fixes
-
-- **dev**: seat node's distribution on loopback
-
-_4 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.24.0)
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.33.0)
 
 </details>
 
