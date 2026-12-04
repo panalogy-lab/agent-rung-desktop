@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.33.0, released 2026-11-16, 9 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.33.0, released 2026-11-16, 10 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -33,6 +33,233 @@ _1 other change \(chores, docs, tests, refactors\)\._
 ## In testing
 
 Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.44.0 · 2026-12-04 · 156 features, 52 fixes</summary>
+
+#### ✨ Features
+
+- **desktop**: install an update only after both signatures verify
+- **release**: one command makes the update key and places each half
+- **release**: sign every feed entry with ML\-DSA\-65 in the mirror job
+- **desktop**: check an update's ML\-DSA\-65 signature after download
+- **web**: the overview shows its field proof right after the map
+- **web**: the overview leads with its map, each group's stage named
+- **web**: the overview map's startup groups carry count and funding
+- **web**: the overview PDF's letterhead and footer
+- **web**: the overview's field cases are the team's
+- **web**: the overview PDF set from the team's updated document
+- **web**: the overview as a page, its PDF a download
+- **model**: a document run is told its documents
+- **model**: a pass reads what is due, slice by slice
+- **model**: a fingerprint per machine and the due set it gives
+- **model**: get\_site\_model says if the controller runs the logic
+- **sidecar**: the desktop answers a timing capture on its link
+- **foresight**: a command slower to be confirmed is a kept finding
+- **model**: a timed transition names its preset and where it comes from
+- **model**: each command and the answer its state waits on, timed
+- **foresight**: answer each stated intent on every run
+- **model**: name each step of a path by the tag values it shows
+- **model**: a person states an intent, and check\_intent answers it
+- **model**: check a stated intent against the model, within a bound
+- **foresight**: each witness line says when it was read
+- **foresight**: mark findings on logic that differs, witness lines
+- **model**: forces read at each scan through the mirror tags
+- **model**: the witness of change, logic read against its file
+- **sidecar**: plc\.logic\_signature, a controller's names by scope
+- **model**: each machine's coverage beside the model
+- **foresight**: each controller's mode stored on change
+- **model**: each machine's gate, found in its logic
+- **foresight**: the model's tags watched, each state's coverage counted
+- **logic**: ask whether a new file runs; list uploads
+- **logic**: keep every upload; the owner says which runs
+- **foresight**: a stale link is a finding the engine keeps
+- **model**: each controller's enclosure
+- **foresight**: how old an MSG link's value is
+- **foresight**: a watched tag no rung names is unwritten
+- **model**: get\_site\_model answers who writes a tag
+- **model**: a guard that waits on a tag nothing writes
+- **foresight**: a change no writer Rung knows explains
+- **model**: store each tag's writers with the extraction
+- **model**: every writer of each tag in the extraction
+- **foresight**: findings show Fails and what was not searched
+- **foresight**: the engine keeps findings of its own
+- **foresight**: a run stores its verdict and not\_searched
+- **reach**: write\_reach for the chat, channel and Foresight
+- **model**: read CASE sequences in ST and SCL into the model
+- **model**: sweep every system with logic into its model
+- **model**: store the extractor's revision beside each anchor
+- **model**: extract Siemens LAD networks as ladder rungs
+- **desktop**: add and connect a Mitsubishi CPU over SLMP
+- **sidecar**: the mitsubishi driver over SLMP
+- **sidecar**: Rung's own SLMP client, checked against pymcprotocol
+- **shells**: one approval sheet in both shells, taking props
+- **shells**: the reach block, one file in both shells
+- **engine**: the write\_proposal frame carries its reach
+- **engine**: plc\_write\_reach names the rungs a write reaches
+- **desktop**: Auto Scan follows a moved controller
+- **scan**: the engine keeps a mode only its own protocol read
+- **scan**: every identifier probes and identifies at once
+- **scan**: Siemens S7 CPUs are found by the sweep
+- **shells**: Siemens writes, said where a person sets them up
+- **engine**: a Siemens write is proposed like any other
+- **opcua**: a person's approved write lands over OPC UA
+- **s7**: a person's approved write lands over S7comm
+- **siemens**: the knowledge and the agent name both paths
+- **desktop**: a Siemens row added over S7comm or OPC UA
+- **siemens**: each Siemens row takes the path it was set up with
+- **s7**: the S7comm driver for a Siemens CPU
+- **s7**: Rung's own S7comm client, read\-only
+- **shells**: a finding's and a proposal's record shown
+- **provenance**: the owner reads a site's records, versions, verify
+- **session**: each proposal's end sealed as a record
+- **foresight**: a run's versions kept, each sighting recorded
+- **engine**: append\-only provenance chain per site
+- **plugin**: build the plugin's release commit by git plumbing
+- **mcp**: the channel's write tools declare their answers' shapes
+- **mcp**: read\_plc\_tags declares its answer's shape
+- **mcp**: get\_foresight declares its answer's shape
+- **landing**: the matrix answers an AI app driving the screen
+- **landing**: the landing follows the visitor's scheme
+- **landing**: the matrix shows Rung advisory and live
+- **landing**: the opening leads with Rung's value, all in view at once
+- **landing**: the opening's pieces flow in one after another
+- **landing**: the matrix shows how Agent Rung differs from AI apps
+- **values**: agent\-risk checks named for emergent risk
+- **landing**: the told\-or\-live matrix after the opening
+- **model\_agent**: a notes run's message lists its notes as data
+- **model\_run**: a person's note reaches the model; Foresight's daily
+- **values**: the grounded value says its plant layer is live
+- **landing**: the opening says Rung understands the system, live
+- **landing**: the opening's lines fly in one by one
+- **landing**: the opening, its sticky header and the rail's sheets
+- **landing**: the loop's six new steps, its rail and its first view
+- **landing**: the loop dissolves between 2 s scenes
+- **web**: the landing draws Rung's loop, plant to yes
+- **plugin**: license, icon and listing fields
+- **web**: the landing and consent page link the policy
+- **listing**: a claims check holds the policy to the code
+- **web**: /privacy, /terms and /docs prerender as full pages
+- **demo**: one headless bridge unit per demo account, and its guard
+- **engine**: the demo list, seeded at sign\-in, and its two routes
+- **web**: the landing reads in cards, the lab to the field on top
+- **intro**: slide 2 shows the five values in both shells
+- **web**: five value cards open the landing page
+- **plugin**: ask the owner before remove\_document
+- **plugin**: check a machine's controllers before reading them
+- **shells**: the Activity sheet and the tray's approvals
+- **activity**: a scan ask counts while it waits and ends in a line
+- **activity**: the owner's route, the 90\-day sweep, the export
+- **session**: every request to the desktop goes through send\_rpc
+- **activity**: the activity table and its writer
+- **shells**: the scan sheet and a site's approved ranges
+- **channel**: the owner's Claude asks scan\_range through the channel
+- **engine**: the owner approves or refuses a scan\_range ask
+- **engine**: scan\_range, gated by class, width, spacing, approval
+- **sidecar**: scan only under PLC\_SCAN\_LOOPBACK\_ONLY
+- **plugin**: channel\_eval stages the plugin and reads streams
+- **desktop**: Rung stays in the tray with its window closed
+- **desktop**: the page hands the engine link to Rust
+- **desktop**: Rust supervises the sidecar and holds the link
+- **plugin**: manifest, Rung's server, skills and README
+- **plugin**: Rung's hooks hold check\-before\-propose
+- **sheet**: a write asked from a connected app says so
+- **engine**: check\_preconditions, the engine's own check
+- **channel**: propose\_write holds on Rung's sheet behind a check
+- **foresight**: the sheet says when it watches without live data
+- **channel**: foresight\_status and set\_foresight
+- **foresight**: the switch and model wakes run with no desktop
+- **rag**: Voyage's embeddings are metered to the owner
+- **web**: the upload page, and who brought each Reference doc
+- **channel**: an owner's Claude brings files to a site
+- **docs**: one pin path for a site's Reference docs
+- **sidecar**: the sidecar holds the engine link
+- **channel**: Connected apps in both shells' profile panel
+- **auth**: a sign\-in link beside the code, and the consent page
+- **channel**: the /mcp an owner's Claude reads their systems through
+- **channel**: the OAuth 2\.1 door an owner's Claude connects through
+- **drawer**: the chat's delete confirm says its files go too
+- **chat**: link each sent upload to its chat; backfill the links
+- **account**: a chat's deletion takes its files; vendors drain after
+- **engine**: sign\-in records go after 30 days
+- **account**: an owner downloads everything Rung holds as a zip
+- **engine**: logs hold no owner's content, even in a crash
+- **runner**: OpenAI tracing off everywhere, sensitive data off
+- **account**: an owner deletes their own account on a mailed code
+- **engine**: delete a thread, a system or an account completely
+- **runner**: Claude runs drop past turns' tool rounds
+- **runner**: OpenAI runs drop past turns' tool rounds
+- **runner**: OpenAI runs on the SDK's compaction session
+- **runner**: a vendor switch keeps what was said; harness sets
+- **runner**: every Claude run on anthropic's tool runner
+- **foresight**: options and filter in sheets; the list gets the panel
+- **foresight**: the viewer's filter over findings
+- **panel**: lamps lit with no ring, a halo of their own colour
+
+#### 🐛 Fixes
+
+- **web**: the overview map's rows share one height
+- **web**: space the overview map's two notes apart
+- **web**: the overview's figures one to a row
+- **model**: a whole pass drops a notes run's stale key
+- **model**: a group is read once a pass, not in every slice
+- **foresight**: a captured pair with no answer says why
+- **foresight**: a rule that holds reads Holds, never Fails
+- **foresight**: a model sighting keeps the engine's evidence
+- **foresight**: a change is told once though a sighting recites it
+- **model**: not\_found says no uploaded logic names the tag
+- **parser**: bound a parse from its start, kill it there
+- **scan**: the manager runs every brand in one sweep
+- **s7\_e2e**: a run that cannot make its system stops its relay
+- **agents**: a Siemens write request is answered with its refusal
+- **s7**: a connection is called by the address its row stores
+- **provenance**: a record that no longer parses says so
+- **plugin**: an answer's own error status ranks in outcome\.sh
+- **landing**: the opening fits a short phone's first screen
+- **landing**: Read more is as wide as its words
+- **landing**: the matrix path's head stays inside its quadrant
+- **landing**: the loop's names box holds the longest name line
+- **landing**: the matrix's risk lines start level in a row
+- **landing**: fit the title once its stylesheet applies
+- **landing**: refit on the next frame, not in the observer
+- **landing**: the lit step mark clears the caption
+- **landing**: the title fits its column; the rail's names hold
+- **web,desktop**: next, in the pipeline: a local model
+- **web**: the landing's icons draw as markup, not \{&#64;⁠html\}
+- **test**: plc\.discover\_and\_connect is gone from the frozen list
+- **web**: a stale close event never empties a reopened sheet
+- **web**: the card refs are state, so bind:this is reactive
+- **web**: a hash that cannot be decoded never throws at load
+- **engine**: a route naming another owner's system answers 404
+- **engine**: a socket frame naming another owner's system is refused
+- **relay**: pass approvals\_pending on as the sidecar and Rust do
+- **plugin**: rung\-foresight quotes a status value, not a name
+- **plugin**: channel\_eval stages the committed \.mcp\.json
+- **agent**: a linked desktop gives the chat turn scan\_range
+- **engine**: replay waiting scan asks oldest first
+- **desktop**: one system across the web and a closed window
+- **plugin**: hooks match the plugin's tool names only
+- **channel**: a stale check is refused before tag\_write reads
+- **channel**: propose\_write reads the stored tier outside tests
+- **shells**: the doc origin's type stays inside PinnedUpload
+- **dev**: a run's NON\_ADMIN\_VENDOR outlives dev\.env
+- **auth**: consent keeps the request through a sign\-in
+- **auth**: the link tab hears the result of a sign\-in by its link
+- **web**: inline code pads in em, as the desktop's
+- **lamps**: an unlit lens is a grey dome with no ring
+- **web**: set text on the desktop's lines
+- **sidecar**: log lines carry sizes, not the owner's text
+- **plc**: a controller not connected is yellow or grey, never red
+
+#### Performance
+
+- **model**: extract in linear time, cap a rung at 64 KB
+
+_121 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.44.0)
+
+</details>
 
 <details>
 <summary>v3.43.0 · 2026-11-18 · 2 features, 9 fixes</summary>
