@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -242,7 +242,33 @@ _121 other changes \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.45.0 · 2026-12-05 · 7 features, 4 fixes</summary>
+
+#### ✨ Features
+
+- **shells**: What's new in both headers, before Profile
+- **shells**: What's new, one component in both shells
+- **updates**: /updates keeps its header in view
+- **updates**: the bar in amber, taller, sliding in
+- **updates**: posts back to September; git in a node helper
+- **web**: /updates, and a bar naming the newest update
+- **web**: eleven plain\-language updates, and the plan overlap check
+
+#### 🐛 Fixes
+
+- **desktop**: panel\.css back in step with the web's
+- **updates**: the bar's link loads /updates as a full page
+- **web**: the opening still fits its first screen with the bar
+- **release**: pin the relay as it is on main
+
+_5 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.45.0)
+
+</details>
 
 ## Earlier versions
 
