@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 2 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -243,6 +243,49 @@ _121 other changes \(chores, docs, tests, refactors\)\._
 ## In testing
 
 Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.46.0 · 2026-12-08 · 12 features, 16 fixes</summary>
+
+#### ✨ Features
+
+- **box**: engine rebuilds the engine and web in the running box, 232
+- **chat**: the thread shows a voice note's transcript, 232
+- **chat**: the turn reads a voice note's transcript as data, 232
+- **box**: box\.py provisions and checks the transcriber, 232
+- **box**: a transcriber in the box, shut in, 232
+- **upload**: audio goes to TRANSCRIBE\_URL when set, 232
+- **foresight**: the agent leaves departures and timing to the engine
+- **foresight**: the engine reports departures and step timing
+- **box**: TLS 1\.3 front and the gateway's filter
+- **box**: services, the egress lock and its checks
+- **box**: build and provision the Rung box image \(230 step 1\)
+- **dev**: SEAT\_VENDORS names the vendors a seat's engine has
+
+#### 🐛 Fixes
+
+- **box**: lang\-clips opens the build proxy past the lock, 232
+- **box**: no OpenAI key in the box's engine, 232
+- **box**: stt\-fuzz names a file as a browser does, 232
+- **box**: the transcriber's memory read where its slice is, 232
+- **box**: the front waits 290 s on a chat upload, 232
+- **web**: a recording's upload waits 300 s, 232
+- **foresight**: a response pair's machine is captured too, 234
+- **foresight**: a mutual wait with an outside escape, 234
+- **foresight**: capture a machine when none is timed, 234
+- **foresight**: a NUL in a run's answer keeps its findings, 238
+- **upload**: a name a vendor forbids still attaches
+- **ws**: a refusal reaches the user as plain text
+- **box**: vendor\-reach's recased beta carries a bad value
+- **sidecar**: a turn runs on an engine with no OpenAI key
+- **upload**: an attachment goes to the engine's configured vendors
+- **updates**: the bar wraps its title, never cut
+
+_10 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.46.0)
+
+</details>
 
 <details>
 <summary>v3.45.0 · 2026-12-05 · 7 features, 4 fixes</summary>
