@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 2 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 3 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -243,6 +243,27 @@ _121 other changes \(chores, docs, tests, refactors\)\._
 ## In testing
 
 Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.47.0 · 2026-12-09 · 3 features, 3 fixes</summary>
+
+#### ✨ Features
+
+- **foresight**: the prompt reads the statements, 239
+- **foresight**: screen keeps a tool citation on a statement, 239
+- **foresight**: the tools answer the engine's statements, 239
+
+#### 🐛 Fixes
+
+- **cip**: pair a connected reply by its connection, 240
+- **foresight**: cite a statement by its id and rungs, 239
+- **foresight**: cite a statement's rungs with its id, 239
+
+_4 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.0)
+
+</details>
 
 <details>
 <summary>v3.46.0 · 2026-12-08 · 12 features, 16 fixes</summary>
