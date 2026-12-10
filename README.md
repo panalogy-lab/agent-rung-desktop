@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.47.3, released 2026-12-10, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.47.3, released 2026-12-10, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -26,7 +26,23 @@ Released 2026-12-10\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.48.0 · 2026-12-10 · 2 features, 1 fix</summary>
+
+#### ✨ Features
+
+- **desktop**: adopt a different controller at a saved place, 250
+- **scan**: name a different controller at a saved place, 250
+
+#### 🐛 Fixes
+
+- **s7**: key a CPU naming no serial by its order code and address, 248
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.0)
+
+</details>
 
 ## Earlier versions
 
