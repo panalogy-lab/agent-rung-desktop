@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 5 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.44.0, released 2026-12-04, 6 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -243,6 +243,17 @@ _121 other changes \(chores, docs, tests, refactors\)\._
 ## In testing
 
 Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.47.3 · 2026-12-10 · 0 features, 1 fix</summary>
+
+#### 🐛 Fixes
+
+- **sidecar**: name the release to the edge on the engine link, 245
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.3)
+
+</details>
 
 <details>
 <summary>v3.47.2 · 2026-12-09 · 0 features, 1 fix</summary>
