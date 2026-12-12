@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.48.1, released 2026-12-11, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.48.1, released 2026-12-11, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -34,7 +34,22 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.48.2 · 2026-12-12 · 0 features, 3 fixes</summary>
+
+#### 🐛 Fixes
+
+- **desktop**: opening Rung again on Windows shows the running app, 259
+- **erlang**: a site model is stored a thousand to a statement, 261
+- **erlang**: a system's stored tier is the tier enforced on it, 260
+
+_2 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.2)
+
+</details>
 
 ## Earlier versions
 
