@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.48.1, released 2026-12-11, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.48.2, released 2026-12-12, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,38 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.48\.1
+## Download v3\.48\.2
 
-Released 2026-12-11\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-12\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.48\.1\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.48\.1\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.48\.1\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.48\.2\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.48\.2\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.48\.2\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_x64_en-US.msi) |
 
-## What's new in v3\.48\.1
+## What's new in v3\.48\.2
 
 ### 🐛 Fixes
-
-- **s7**: one CPU keeps one key however its address is written, 258
-- **erlang**: a site model past 12,000 elements is refused, 257
-- **engine**: name the bridge's app from config, never a shell, 254
-
-### Performance
-
-- **erlang**: foresight indexes a machine's moves by from and to, 255
-
-_20 other changes \(chores, docs, tests, refactors\)\._
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.48.2 · 2026-12-12 · 0 features, 3 fixes</summary>
-
-#### 🐛 Fixes
 
 - **desktop**: opening Rung again on Windows shows the running app, 259
 - **erlang**: a site model is stored a thousand to a statement, 261
@@ -47,11 +28,30 @@ Newer builds being tested before one becomes the download above, newest first\.
 
 _2 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.2)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.48.1 · 2026-12-11 · 0 features, 3 fixes</summary>
+
+#### 🐛 Fixes
+
+- **s7**: one CPU keeps one key however its address is written, 258
+- **erlang**: a site model past 12,000 elements is refused, 257
+- **engine**: name the bridge's app from config, never a shell, 254
+
+#### Performance
+
+- **erlang**: foresight indexes a machine's moves by from and to, 255
+
+_20 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.1)
+
+</details>
 
 <details>
 <summary>v3.48.0 · 2026-12-10 · 2 features, 1 fix</summary>
@@ -442,32 +442,6 @@ _121 other changes \(chores, docs, tests, refactors\)\._
 _1 other change \(chores, docs, tests, refactors\)\._
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.43.0)
-
-</details>
-
-<details>
-<summary>v3.42.0 · 2026-11-17 · 5 features, 6 fixes</summary>
-
-#### ✨ Features
-
-- **dialogs**: costs, image view, new chat and profile on the panel
-- **dialogs**: camera, upload warning and script console on the panel
-- **chrome**: the chat chrome on panel tokens in both shells
-- **approval**: the write sheet on the panel sheet
-- **chrome**: pilot lights and an annunciator in both shells
-
-#### 🐛 Fixes
-
-- **chat**: the web chat starts below its fixed header
-- **chrome**: the chat input and thread rows in panel ink and size
-- **chrome**: the header's sweep is the turn's one motion
-- **chrome**: the desktop's scanning overlay on panel tokens
-- **dialogs**: own their insets, icon room and ink
-- **costs**: read the engine's daily list and cost names
-
-_2 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.42.0)
 
 </details>
 
