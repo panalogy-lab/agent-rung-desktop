@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.47.3, released 2026-12-10, 2 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.48.1, released 2026-12-11, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,44 +8,35 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.47\.3
+## Download v3\.48\.1
 
-Released 2026-12-10\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-11\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.47\.3\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.47.3/Agent.Rung_3.47.3_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.47\.3\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.47.3/Agent.Rung_3.47.3_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.47\.3\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.47.3/Agent.Rung_3.47.3_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.48\.1\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.48\.1\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.48\.1\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.1/Agent.Rung_3.48.1_x64_en-US.msi) |
 
-## What's new in v3\.47\.3
+## What's new in v3\.48\.1
 
 ### 🐛 Fixes
-
-- **sidecar**: name the release to the edge on the engine link, 245
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.48.1 · 2026-12-11 · 0 features, 3 fixes</summary>
-
-#### 🐛 Fixes
 
 - **s7**: one CPU keeps one key however its address is written, 258
 - **erlang**: a site model past 12,000 elements is refused, 257
 - **engine**: name the bridge's app from config, never a shell, 254
 
-#### Performance
+### Performance
 
 - **erlang**: foresight indexes a machine's moves by from and to, 255
 
 _20 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.1)
+## In testing
 
-</details>
+No newer build is in testing right now\.
+
+## Earlier versions
 
 <details>
 <summary>v3.48.0 · 2026-12-10 · 2 features, 1 fix</summary>
@@ -63,7 +54,16 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 
 </details>
 
-## Earlier versions
+<details>
+<summary>v3.47.3 · 2026-12-10 · 0 features, 1 fix</summary>
+
+#### 🐛 Fixes
+
+- **sidecar**: name the release to the edge on the engine link, 245
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.3)
+
+</details>
 
 <details>
 <summary>v3.47.2 · 2026-12-09 · 0 features, 1 fix</summary>
@@ -453,42 +453,6 @@ _1 other change \(chores, docs, tests, refactors\)\._
 _2 other changes \(chores, docs, tests, refactors\)\._
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.42.0)
-
-</details>
-
-<details>
-<summary>v3.40.0 · 2026-11-17 · 3 features, 1 fix</summary>
-
-#### ✨ Features
-
-- **panel**: the PLC panel on panel tokens and controls
-- **panel**: tier, audience, rules and Foresight on panel controls
-- **panel**: the panel controls, one copy in both shells
-
-#### 🐛 Fixes
-
-- **panel**: control contrast, input edges and one lamp per connection
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.40.0)
-
-</details>
-
-<details>
-<summary>v3.39.0 · 2026-11-17 · 5 features, 1 fix</summary>
-
-#### ✨ Features
-
-- **chat**: one typing line in both shells
-- **header**: the web header on the panel sheet
-- **chat**: the chat thread and its chrome on the panel sheet
-- **shell\_sync**: the ratchet holds \.css pairs too
-- **shells**: one panel sheet, the chat screen on the panel ground
-
-#### 🐛 Fixes
-
-- **bridge**: a closed desktop reads as no bridge, not an old release
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.39.0)
 
 </details>
 
