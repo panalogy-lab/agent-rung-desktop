@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.48.2, released 2026-12-12, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.49.0, released 2026-12-13, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,19 +8,49 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.48\.2
+## Download v3\.49\.0
 
-Released 2026-12-12\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-13\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.48\.2\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.48\.2\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.48\.2\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.48.2/Agent.Rung_3.48.2_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.49\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.0/Agent.Rung_3.49.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.49\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.0/Agent.Rung_3.49.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.49\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.0/Agent.Rung_3.49.0_x64_en-US.msi) |
 
-## What's new in v3\.48\.2
+## What's new in v3\.49\.0
+
+### ✨ Features
+
+- **desktop**: a red PLC lamp shows its reason beside it, 265
 
 ### 🐛 Fixes
+
+- **sidecar**: a refused listing reads MB0 before the lamp goes red, 265
+
+_3 other changes \(chores, docs, tests, refactors\)\._
+
+## In testing
+
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.49.1 · 2026-12-13 · 0 features, 1 fix</summary>
+
+#### 🐛 Fixes
+
+- **sidecar**: an answered listing reads MB0 before a green lamp, 265
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.49.1)
+
+</details>
+
+## Earlier versions
+
+<details>
+<summary>v3.48.2 · 2026-12-12 · 0 features, 3 fixes</summary>
+
+#### 🐛 Fixes
 
 - **desktop**: opening Rung again on Windows shows the running app, 259
 - **erlang**: a site model is stored a thousand to a statement, 261
@@ -28,28 +58,9 @@ Released 2026-12-12\. The app needs an Agent Rung account to do anything\.
 
 _2 other changes \(chores, docs, tests, refactors\)\._
 
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.49.0 · 2026-12-13 · 1 feature, 1 fix</summary>
-
-#### ✨ Features
-
-- **desktop**: a red PLC lamp shows its reason beside it, 265
-
-#### 🐛 Fixes
-
-- **sidecar**: a refused listing reads MB0 before the lamp goes red, 265
-
-_3 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.49.0)
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.2)
 
 </details>
-
-## Earlier versions
 
 <details>
 <summary>v3.48.1 · 2026-12-11 · 0 features, 3 fixes</summary>
@@ -433,32 +444,6 @@ _5 other changes \(chores, docs, tests, refactors\)\._
 _121 other changes \(chores, docs, tests, refactors\)\._
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.44.0)
-
-</details>
-
-<details>
-<summary>v3.43.0 · 2026-11-18 · 2 features, 9 fixes</summary>
-
-#### ✨ Features
-
-- **landing**: ten shots from one clean gpt\-6\.2\-sol run
-- **landing**: the twelve shots on the panel sheet
-
-#### 🐛 Fixes
-
-- **panel**: the bodies keep the canvas's white and black
-- **shots**: a failed run keeps the sizes of what it wrote
-- **shots**: design waits out a fresh run; refusal reads chat
-- **shots**: the write scene finds the panel's sheet
-- **shots**: the scenes on the panel's annunciator, rocker and caps
-- **landing**: the page on the panel's dark set
-- **tour**: the popover on panel tokens over driver\.js's own
-- **sign\-in**: the dark set behind it, the light card, one box
-- **intro**: the slides on the panel sheet, diagrams in agent amber
-
-_1 other change \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.43.0)
 
 </details>
 
