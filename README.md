@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.49.1, released 2026-12-13, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.50.0, released 2026-12-14, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,30 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.49\.1
+## Download v3\.50\.0
 
-Released 2026-12-13\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-14\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.49\.1\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.1/Agent.Rung_3.49.1_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.49\.1\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.1/Agent.Rung_3.49.1_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.49\.1\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.49.1/Agent.Rung_3.49.1_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.50\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.50\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.50\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_x64_en-US.msi) |
 
-## What's new in v3\.49\.1
+## What's new in v3\.50\.0
 
-### 🐛 Fixes
-
-- **sidecar**: an answered listing reads MB0 before a green lamp, 265
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.50.0 · 2026-12-14 · 6 features, 5 fixes</summary>
-
-#### ✨ Features
+### ✨ Features
 
 - **agent**: the modeler reads its tools' shapes from the tools, 268
 - **agent**: preflight drops get\_rung and the scan's own rules, 267
@@ -40,7 +29,7 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **agent**: the hypothesis prompt keeps rules, tools say their use, 266
 - **engine**: the model tools say their own rules, 266
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - **foresight**: the engine's new names name no shell, 270
 - **panel**: Foresight says the desktop is on another site, 270
@@ -50,11 +39,22 @@ Newer builds being tested before one becomes the download above, newest first\.
 
 _12 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.50.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.49.1 · 2026-12-13 · 0 features, 1 fix</summary>
+
+#### 🐛 Fixes
+
+- **sidecar**: an answered listing reads MB0 before a green lamp, 265
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.49.1)
+
+</details>
 
 <details>
 <summary>v3.49.0 · 2026-12-13 · 1 feature, 1 fix</summary>
@@ -217,32 +217,6 @@ _4 other changes \(chores, docs, tests, refactors\)\._
 _10 other changes \(chores, docs, tests, refactors\)\._
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.46.0)
-
-</details>
-
-<details>
-<summary>v3.45.0 · 2026-12-05 · 7 features, 4 fixes</summary>
-
-#### ✨ Features
-
-- **shells**: What's new in both headers, before Profile
-- **shells**: What's new, one component in both shells
-- **updates**: /updates keeps its header in view
-- **updates**: the bar in amber, taller, sliding in
-- **updates**: posts back to September; git in a node helper
-- **web**: /updates, and a bar naming the newest update
-- **web**: eleven plain\-language updates, and the plan overlap check
-
-#### 🐛 Fixes
-
-- **desktop**: panel\.css back in step with the web's
-- **updates**: the bar's link loads /updates as a full page
-- **web**: the opening still fits its first screen with the bar
-- **release**: pin the relay as it is on main
-
-_5 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.45.0)
 
 </details>
 
