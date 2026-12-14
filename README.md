@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.49.1, released 2026-12-13, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.49.1, released 2026-12-13, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -26,7 +26,33 @@ Released 2026-12-13\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.50.0 · 2026-12-14 · 6 features, 5 fixes</summary>
+
+#### ✨ Features
+
+- **agent**: the modeler reads its tools' shapes from the tools, 268
+- **agent**: preflight drops get\_rung and the scan's own rules, 267
+- **knowledge**: the Siemens controller check scans first, 267
+- **engine**: get\_fsm says it carries dominant\_condition\_checks, 267
+- **agent**: the hypothesis prompt keeps rules, tools say their use, 266
+- **engine**: the model tools say their own rules, 266
+
+#### 🐛 Fixes
+
+- **foresight**: the engine's new names name no shell, 270
+- **panel**: Foresight says the desktop is on another site, 270
+- **foresight**: the desktop on another site is not this site's, 270
+- **session**: a Foresight request reaches only its own site, 270
+- **foresight**: a citation's detail may name its statement, 269
+
+_12 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.50.0)
+
+</details>
 
 ## Earlier versions
 
