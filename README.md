@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.50.0, released 2026-12-14, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.51.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,49 +8,23 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.50\.0
+## Download v3\.51\.0
 
-Released 2026-12-14\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.50\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.50\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.50\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.50.0/Agent.Rung_3.50.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.51\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.51\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.51\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_x64_en-US.msi) |
 
-## What's new in v3\.50\.0
+## What's new in v3\.51\.0
 
 ### ✨ Features
 
-- **agent**: the modeler reads its tools' shapes from the tools, 268
-- **agent**: preflight drops get\_rung and the scan's own rules, 267
-- **knowledge**: the Siemens controller check scans first, 267
-- **engine**: get\_fsm says it carries dominant\_condition\_checks, 267
-- **agent**: the hypothesis prompt keeps rules, tools say their use, 266
-- **engine**: the model tools say their own rules, 266
-
-### 🐛 Fixes
-
-- **foresight**: the engine's new names name no shell, 270
-- **panel**: Foresight says the desktop is on another site, 270
-- **foresight**: the desktop on another site is not this site's, 270
-- **session**: a Foresight request reaches only its own site, 270
-- **foresight**: a citation's detail may name its statement, 269
-
-_12 other changes \(chores, docs, tests, refactors\)\._
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.51.0 · 2026-12-22 · 1 feature, 5 fixes</summary>
-
-#### ✨ Features
-
 - **consent**: a Select all box grants every listed system, 273
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - **desktop**: an update on Windows ends the old sidecar first, 274
 - **e2e**: the chat check reads a verdict label with a scope, 272
@@ -60,11 +34,55 @@ Newer builds being tested before one becomes the download above, newest first\.
 
 _2 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.51.0)
+## In testing
+
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.52.0 · 2026-12-22 · 2 features, 1 fix</summary>
+
+#### ✨ Features
+
+- **web**: a controller that stopped answering shows Unhealthy, 275
+- **sidecar**: a dropped S7 or SLMP link reopens at the next read, 275
+
+#### 🐛 Fixes
+
+- **sidecar**: a reset as a connection opens is named, not raw, 275
+
+_1 other change \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.52.0)
 
 </details>
 
 ## Earlier versions
+
+<details>
+<summary>v3.50.0 · 2026-12-14 · 6 features, 5 fixes</summary>
+
+#### ✨ Features
+
+- **agent**: the modeler reads its tools' shapes from the tools, 268
+- **agent**: preflight drops get\_rung and the scan's own rules, 267
+- **knowledge**: the Siemens controller check scans first, 267
+- **engine**: get\_fsm says it carries dominant\_condition\_checks, 267
+- **agent**: the hypothesis prompt keeps rules, tools say their use, 266
+- **engine**: the model tools say their own rules, 266
+
+#### 🐛 Fixes
+
+- **foresight**: the engine's new names name no shell, 270
+- **panel**: Foresight says the desktop is on another site, 270
+- **foresight**: the desktop on another site is not this site's, 270
+- **session**: a Foresight request reaches only its own site, 270
+- **foresight**: a citation's detail may name its statement, 269
+
+_12 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.50.0)
+
+</details>
 
 <details>
 <summary>v3.49.1 · 2026-12-13 · 0 features, 1 fix</summary>
@@ -195,49 +213,6 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 _4 other changes \(chores, docs, tests, refactors\)\._
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.0)
-
-</details>
-
-<details>
-<summary>v3.46.0 · 2026-12-08 · 12 features, 16 fixes</summary>
-
-#### ✨ Features
-
-- **box**: engine rebuilds the engine and web in the running box, 232
-- **chat**: the thread shows a voice note's transcript, 232
-- **chat**: the turn reads a voice note's transcript as data, 232
-- **box**: box\.py provisions and checks the transcriber, 232
-- **box**: a transcriber in the box, shut in, 232
-- **upload**: audio goes to TRANSCRIBE\_URL when set, 232
-- **foresight**: the agent leaves departures and timing to the engine
-- **foresight**: the engine reports departures and step timing
-- **box**: TLS 1\.3 front and the gateway's filter
-- **box**: services, the egress lock and its checks
-- **box**: build and provision the Rung box image \(230 step 1\)
-- **dev**: SEAT\_VENDORS names the vendors a seat's engine has
-
-#### 🐛 Fixes
-
-- **box**: lang\-clips opens the build proxy past the lock, 232
-- **box**: no OpenAI key in the box's engine, 232
-- **box**: stt\-fuzz names a file as a browser does, 232
-- **box**: the transcriber's memory read where its slice is, 232
-- **box**: the front waits 290 s on a chat upload, 232
-- **web**: a recording's upload waits 300 s, 232
-- **foresight**: a response pair's machine is captured too, 234
-- **foresight**: a mutual wait with an outside escape, 234
-- **foresight**: capture a machine when none is timed, 234
-- **foresight**: a NUL in a run's answer keeps its findings, 238
-- **upload**: a name a vendor forbids still attaches
-- **ws**: a refusal reaches the user as plain text
-- **box**: vendor\-reach's recased beta carries a bad value
-- **sidecar**: a turn runs on an engine with no OpenAI key
-- **upload**: an attachment goes to the engine's configured vendors
-- **updates**: the bar wraps its title, never cut
-
-_10 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.46.0)
 
 </details>
 
