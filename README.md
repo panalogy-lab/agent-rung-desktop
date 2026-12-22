@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.51.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.52.0, released 2026-12-22, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,23 +8,43 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.51\.0
+## Download v3\.52\.0
 
 Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.51\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.51\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.51\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.51.0/Agent.Rung_3.51.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.52\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.52\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.52\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_x64_en-US.msi) |
 
-## What's new in v3\.51\.0
+## What's new in v3\.52\.0
 
 ### ✨ Features
 
-- **consent**: a Select all box grants every listed system, 273
+- **web**: a controller that stopped answering shows Unhealthy, 275
+- **sidecar**: a dropped S7 or SLMP link reopens at the next read, 275
 
 ### 🐛 Fixes
+
+- **sidecar**: a reset as a connection opens is named, not raw, 275
+
+_1 other change \(chores, docs, tests, refactors\)\._
+
+## In testing
+
+No newer build is in testing right now\.
+
+## Earlier versions
+
+<details>
+<summary>v3.51.0 · 2026-12-22 · 1 feature, 5 fixes</summary>
+
+#### ✨ Features
+
+- **consent**: a Select all box grants every listed system, 273
+
+#### 🐛 Fixes
 
 - **desktop**: an update on Windows ends the old sidecar first, 274
 - **e2e**: the chat check reads a verdict label with a scope, 272
@@ -34,29 +54,9 @@ Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
 
 _2 other changes \(chores, docs, tests, refactors\)\._
 
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.52.0 · 2026-12-22 · 2 features, 1 fix</summary>
-
-#### ✨ Features
-
-- **web**: a controller that stopped answering shows Unhealthy, 275
-- **sidecar**: a dropped S7 or SLMP link reopens at the next read, 275
-
-#### 🐛 Fixes
-
-- **sidecar**: a reset as a connection opens is named, not raw, 275
-
-_1 other change \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.52.0)
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.51.0)
 
 </details>
-
-## Earlier versions
 
 <details>
 <summary>v3.50.0 · 2026-12-14 · 6 features, 5 fixes</summary>
@@ -192,27 +192,6 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 - **cip**: read an array member's masked atomic type, 241
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.1)
-
-</details>
-
-<details>
-<summary>v3.47.0 · 2026-12-09 · 3 features, 3 fixes</summary>
-
-#### ✨ Features
-
-- **foresight**: the prompt reads the statements, 239
-- **foresight**: screen keeps a tool citation on a statement, 239
-- **foresight**: the tools answer the engine's statements, 239
-
-#### 🐛 Fixes
-
-- **cip**: pair a connected reply by its connection, 240
-- **foresight**: cite a statement by its id and rungs, 239
-- **foresight**: cite a statement's rungs with its id, 239
-
-_4 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.0)
 
 </details>
 
