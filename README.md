@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.52.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.53.0, released 2026-12-22, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,44 +8,26 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.52\.0
+## Download v3\.53\.0
 
 Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.52\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.52\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.52\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.52.0/Agent.Rung_3.52.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.53\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.53\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.53\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_x64_en-US.msi) |
 
-## What's new in v3\.52\.0
+## What's new in v3\.53\.0
 
 ### ✨ Features
-
-- **web**: a controller that stopped answering shows Unhealthy, 275
-- **sidecar**: a dropped S7 or SLMP link reopens at the next read, 275
-
-### 🐛 Fixes
-
-- **sidecar**: a reset as a connection opens is named, not raw, 275
-
-_1 other change \(chores, docs, tests, refactors\)\._
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.53.0 · 2026-12-22 · 4 features, 9 fixes</summary>
-
-#### ✨ Features
 
 - **engine**: a new socket gets the writes still waiting, 278
 - **lab**: read an S7 CPU that lists no blocks by address, 184
 - **lab**: lab\_bridge\.py brings up and reads the lab
 - **relay**: \-\-reads\-only, \-\-connect\-only, \-\-sidecar\-log, secret
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - **engine**: a rig's own force is no longer a PLC force, 279
 - **web**: only a refused sign\-in signs the user out, 278
@@ -59,11 +41,29 @@ Newer builds being tested before one becomes the download above, newest first\.
 
 _5 other changes \(chores, docs, tests, refactors\)\._
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.53.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.52.0 · 2026-12-22 · 2 features, 1 fix</summary>
+
+#### ✨ Features
+
+- **web**: a controller that stopped answering shows Unhealthy, 275
+- **sidecar**: a dropped S7 or SLMP link reopens at the next read, 275
+
+#### 🐛 Fixes
+
+- **sidecar**: a reset as a connection opens is named, not raw, 275
+
+_1 other change \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.52.0)
+
+</details>
 
 <details>
 <summary>v3.51.0 · 2026-12-22 · 1 feature, 5 fixes</summary>
@@ -209,17 +209,6 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 - **ab**: reopen a session the controller ended, 242
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.2)
-
-</details>
-
-<details>
-<summary>v3.47.1 · 2026-12-09 · 0 features, 1 fix</summary>
-
-#### 🐛 Fixes
-
-- **cip**: read an array member's masked atomic type, 241
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.1)
 
 </details>
 
