@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.52.0, released 2026-12-22, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.52.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -33,7 +33,35 @@ _1 other change \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.53.0 · 2026-12-22 · 4 features, 9 fixes</summary>
+
+#### ✨ Features
+
+- **engine**: a new socket gets the writes still waiting, 278
+- **lab**: read an S7 CPU that lists no blocks by address, 184
+- **lab**: lab\_bridge\.py brings up and reads the lab
+- **relay**: \-\-reads\-only, \-\-connect\-only, \-\-sidecar\-log, secret
+
+#### 🐛 Fixes
+
+- **engine**: a rig's own force is no longer a PLC force, 279
+- **web**: only a refused sign\-in signs the user out, 278
+- **release**: pin the relay as the lab bridge leaves it, 184
+- **sidecar**: a turn the AI service refused says why, 276
+- **lab**: read a siemens row over S7comm on 102 by default, 184
+- **sidecar**: guard every request on the lab's controller list, 243
+- **relay**: \-\-connect\-only bounds every call naming an address, 243
+- **relay**: a timing capture and the logic signature are reads, 184
+- **relay**: \-\-connect\-only lists loopback for the rehearsal
+
+_5 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.53.0)
+
+</details>
 
 ## Earlier versions
 
