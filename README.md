@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.54.0, released 2026-12-23, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.54.0, released 2026-12-23, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -39,7 +39,25 @@ _7 other changes \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.55.0 · 2026-12-23 · 2 features, 1 fix</summary>
+
+#### ✨ Features
+
+- **rag**: Rung sends its own vectors, 286
+- **config**: settings from the environment alone, 286
+
+#### 🐛 Fixes
+
+- **desktop**: no file turns a stand\-in PLC on, 286
+
+_1 other change \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.55.0)
+
+</details>
 
 ## Earlier versions
 
