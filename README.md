@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.53.0, released 2026-12-22, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.53.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -43,7 +43,31 @@ _5 other changes \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.54.0 · 2026-12-23 · 4 features, 5 fixes</summary>
+
+#### ✨ Features
+
+- **io\-list**: Rung reads workbooks itself, bounded, 284
+- **rag**: Rung reads PDFs itself, within limits, 282
+- **foresight**: a run is told what missed means, 281
+- **scan**: a PLC with no mode is asked, put back, 280
+
+#### 🐛 Fixes
+
+- **chat**: no message freezes or empties a page, 285
+- **foresight**: a missed scan is no change, 281
+- **preflight**: faults null is not read, mode fault is a fail, 280
+- **foresight**: a scan that read nothing new wakes no run, 280
+- **scan**: a PLC with no mode is asked, its faults not read, 280
+
+_7 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.54.0)
+
+</details>
 
 ## Earlier versions
 
