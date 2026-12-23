@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.53.0, released 2026-12-22, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.54.0, released 2026-12-23, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,26 +8,52 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.53\.0
+## Download v3\.54\.0
 
-Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-23\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.53\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.53\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.53\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.53.0/Agent.Rung_3.53.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.54\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.54.0/Agent.Rung_3.54.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.54\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.54.0/Agent.Rung_3.54.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.54\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.54.0/Agent.Rung_3.54.0_x64_en-US.msi) |
 
-## What's new in v3\.53\.0
+## What's new in v3\.54\.0
 
 ### ✨ Features
+
+- **io\-list**: Rung reads workbooks itself, bounded, 284
+- **rag**: Rung reads PDFs itself, within limits, 282
+- **foresight**: a run is told what missed means, 281
+- **scan**: a PLC with no mode is asked, put back, 280
+
+### 🐛 Fixes
+
+- **chat**: no message freezes or empties a page, 285
+- **foresight**: a missed scan is no change, 281
+- **preflight**: faults null is not read, mode fault is a fail, 280
+- **foresight**: a scan that read nothing new wakes no run, 280
+- **scan**: a PLC with no mode is asked, its faults not read, 280
+
+_7 other changes \(chores, docs, tests, refactors\)\._
+
+## In testing
+
+No newer build is in testing right now\.
+
+## Earlier versions
+
+<details>
+<summary>v3.53.0 · 2026-12-22 · 4 features, 9 fixes</summary>
+
+#### ✨ Features
 
 - **engine**: a new socket gets the writes still waiting, 278
 - **lab**: read an S7 CPU that lists no blocks by address, 184
 - **lab**: lab\_bridge\.py brings up and reads the lab
 - **relay**: \-\-reads\-only, \-\-connect\-only, \-\-sidecar\-log, secret
 
-### 🐛 Fixes
+#### 🐛 Fixes
 
 - **engine**: a rig's own force is no longer a PLC force, 279
 - **web**: only a refused sign\-in signs the user out, 278
@@ -41,35 +67,9 @@ Released 2026-12-22\. The app needs an Agent Rung account to do anything\.
 
 _5 other changes \(chores, docs, tests, refactors\)\._
 
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.54.0 · 2026-12-23 · 4 features, 5 fixes</summary>
-
-#### ✨ Features
-
-- **io\-list**: Rung reads workbooks itself, bounded, 284
-- **rag**: Rung reads PDFs itself, within limits, 282
-- **foresight**: a run is told what missed means, 281
-- **scan**: a PLC with no mode is asked, put back, 280
-
-#### 🐛 Fixes
-
-- **chat**: no message freezes or empties a page, 285
-- **foresight**: a missed scan is no change, 281
-- **preflight**: faults null is not read, mode fault is a fail, 280
-- **foresight**: a scan that read nothing new wakes no run, 280
-- **scan**: a PLC with no mode is asked, its faults not read, 280
-
-_7 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.54.0)
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.53.0)
 
 </details>
-
-## Earlier versions
 
 <details>
 <summary>v3.52.0 · 2026-12-22 · 2 features, 1 fix</summary>
@@ -222,17 +222,6 @@ _20 other changes \(chores, docs, tests, refactors\)\._
 - **sidecar**: name the release to the edge on the engine link, 245
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.3)
-
-</details>
-
-<details>
-<summary>v3.47.2 · 2026-12-09 · 0 features, 1 fix</summary>
-
-#### 🐛 Fixes
-
-- **ab**: reopen a session the controller ended, 242
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.47.2)
 
 </details>
 
