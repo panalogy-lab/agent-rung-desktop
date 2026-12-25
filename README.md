@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.55.2, released 2026-12-23, 2 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.56.1, released 2026-12-25, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,40 +8,29 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.55\.2
+## Download v3\.56\.1
 
-Released 2026-12-23\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-25\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.55\.2\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.55.2/Agent.Rung_3.55.2_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.55\.2\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.55.2/Agent.Rung_3.55.2_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.55\.2\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.55.2/Agent.Rung_3.55.2_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.56\.1\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.56.1/Agent.Rung_3.56.1_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.56\.1\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.56.1/Agent.Rung_3.56.1_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.56\.1\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.56.1/Agent.Rung_3.56.1_x64_en-US.msi) |
 
-## What's new in v3\.55\.2
+## What's new in v3\.56\.1
 
 ### 🐛 Fixes
-
-- **shells**: a closed tour stays closed, 287
-
-_2 other changes \(chores, docs, tests, refactors\)\._
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.56.1 · 2026-12-25 · 0 features, 3 fixes</summary>
-
-#### 🐛 Fixes
 
 - **model**: a call is one writer, an extraction is bounded, 290
 - **model**: a call Rung cannot read writes its operands, 290
 - **model**: a plain coil on a latch is told, 290
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.56.1)
+## In testing
 
-</details>
+No newer build is in testing right now\.
+
+## Earlier versions
 
 <details>
 <summary>v3.56.0 · 2026-12-25 · 2 features, 2 fixes</summary>
@@ -62,7 +51,18 @@ _2 other changes \(chores, docs, tests, refactors\)\._
 
 </details>
 
-## Earlier versions
+<details>
+<summary>v3.55.2 · 2026-12-23 · 0 features, 1 fix</summary>
+
+#### 🐛 Fixes
+
+- **shells**: a closed tour stays closed, 287
+
+_2 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.55.2)
+
+</details>
 
 <details>
 <summary>v3.55.1 · 2026-12-23 · 0 features, 1 fix</summary>
@@ -218,38 +218,6 @@ _12 other changes \(chores, docs, tests, refactors\)\._
 - **sidecar**: an answered listing reads MB0 before a green lamp, 265
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.49.1)
-
-</details>
-
-<details>
-<summary>v3.49.0 · 2026-12-13 · 1 feature, 1 fix</summary>
-
-#### ✨ Features
-
-- **desktop**: a red PLC lamp shows its reason beside it, 265
-
-#### 🐛 Fixes
-
-- **sidecar**: a refused listing reads MB0 before the lamp goes red, 265
-
-_3 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.49.0)
-
-</details>
-
-<details>
-<summary>v3.48.2 · 2026-12-12 · 0 features, 3 fixes</summary>
-
-#### 🐛 Fixes
-
-- **desktop**: opening Rung again on Windows shows the running app, 259
-- **erlang**: a site model is stored a thousand to a statement, 261
-- **erlang**: a system's stored tier is the tier enforced on it, 260
-
-_2 other changes \(chores, docs, tests, refactors\)\._
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.48.2)
 
 </details>
 
