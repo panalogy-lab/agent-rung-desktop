@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.55.2, released 2026-12-23, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.55.2, released 2026-12-23, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -28,7 +28,26 @@ _2 other changes \(chores, docs, tests, refactors\)\._
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.56.0 · 2026-12-25 · 2 features, 2 fixes</summary>
+
+#### ✨ Features
+
+- **foresight**: a run names the machines it did not judge, 290
+- **engine**: JSON of the engine's own, 289
+
+#### 🐛 Fixes
+
+- **model**: the sweep ends an extraction past its bound, 290
+- **model**: defects told only where no write gives a way, 290
+
+_2 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.56.0)
+
+</details>
 
 ## Earlier versions
 
