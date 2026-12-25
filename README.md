@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.55.2, released 2026-12-23, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.55.2, released 2026-12-23, 2 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -29,6 +29,19 @@ _2 other changes \(chores, docs, tests, refactors\)\._
 ## In testing
 
 Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.56.1 · 2026-12-25 · 0 features, 3 fixes</summary>
+
+#### 🐛 Fixes
+
+- **model**: a call is one writer, an extraction is bounded, 290
+- **model**: a call Rung cannot read writes its operands, 290
+- **model**: a plain coil on a latch is told, 290
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.56.1)
+
+</details>
 
 <details>
 <summary>v3.56.0 · 2026-12-25 · 2 features, 2 fixes</summary>
