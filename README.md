@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.56.1, released 2026-12-25, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.56.1, released 2026-12-25, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -28,7 +28,60 @@ Released 2026-12-25\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.57.0 · 2026-12-28 · 23 features, 15 fixes</summary>
+
+#### ✨ Features
+
+- **release**: sign and publish from Son's Mac, 305
+- **release**: build Windows on the lab laptop, 305
+- **release**: run every suite with one command, 305
+- **model**: say which tags no address is given for, 302
+- **model**: read what a call is given and writes, 302
+- **model**: cut a program at its machines, 301
+- **model**: the page tells both counts, 300
+- **model**: count each move both ways, 300
+- **model**: show how often effects followed, 299
+- **model**: outputs one rung switches together, 299
+- **foresight**: a capture counts its relations, 299
+- **foresight**: read the pairs, count each scan, 299
+- **model**: count how each effect followed, 299
+- **model**: give the modeler its outputs' rungs, 298
+- **model**: read what I/O points are called, 298
+- **model**: the modeler says what outputs move, 298
+- **model**: answers say what a tag moves, 298
+- **model**: what an output moves, held and stored, 298
+- **tools**: sheets answer who writes a tag, 296
+- **model**: the map reads function block sheets, 296
+- **parser**: function block sheets are read, 296
+- **model**: a new document is read whole, 293
+- **model**: a map of the whole plant, 291
+
+#### 🐛 Fixes
+
+- **release**: empty the laptop's build folders whole, 305
+- **model**: give a map's store a hold of its own, 302
+- **model**: read text's bits and copied inputs, 302
+- **model**: hold the plant's page to its bytes, 301
+- **model**: cut small machines apart, end cleanly, 301
+- **model**: an alias and its target are one tag, 298
+- **tools**: a tag's uses are told by the logic, 297
+- **model**: a cut block names its routine's type, 296
+- **foresight**: a departure is cited by its id, 295
+- **runner**: no setting undoes the threshold, 294
+- **docs**: a search answers whole passages, 293
+- **model**: devices leave a program its room, 293
+- **runner**: a chat run keeps what it read, 294
+- **model**: a tag is found as its rungs spell it, 291
+- **model**: a tag the map lacks is not called absent, 291
+
+_13 other changes \(chores, docs, tests, refactors\)\._
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.57.0)
+
+</details>
 
 ## Earlier versions
 
