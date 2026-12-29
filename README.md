@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.58.0, released 2026-12-29, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.59.0, released 2026-12-29, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,41 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.58\.0
+## Download v3\.59\.0
 
 Released 2026-12-29\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.58\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.58\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.58\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.59\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.59.0/Agent.Rung_3.59.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.59\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.59.0/Agent.Rung_3.59.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.59\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.59.0/Agent.Rung_3.59.0_x64_en-US.msi) |
 
-## What's new in v3\.58\.0
+## What's new in v3\.59\.0
 
 ### ✨ Features
-
-- Foresight now looks for six kinds of plant problem on every run: the process, the whole line, what people changed, states the plant rarely enters, lost inputs and outputs, and one fault on many controllers\.
-- The Foresight panel lists findings under those six, each with a line that says what the last run found, that nothing was shown, or why it was not checked\.
-- Each run asks your connected Rockwell controllers whether the I/O modules their programs use are missing or faulted\.
-- The same fault on controllers that run copies of one program is told once, for all of them\.
-- Chat and a connected Claude can tell you which problem a finding shows and what the last run answered for each of the six\.
-- Program faults, security and savings keep headings of their own, and findings from before this version stand under "Not sorted" until a run sees them again\.
-
-### 🐛 Fixes
-
-- What Foresight could not read is no longer listed as a finding; the run's own line says it instead\.
-- A finding stands under a problem only when values Rung read during that run show it\.
-- The last run stays readable while Foresight is off, also after Rung's service restarts\.
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.59.0 · 2026-12-29 · 8 features, 1 fix</summary>
-
-#### ✨ Features
 
 - Foresight now asks your connected Siemens and Mitsubishi controllers, too, whether their I/O modules and remote stations are missing or faulted\.
 - On a Siemens S7\-300 or S7\-400, Rung reads the controller's own list of racks, stations and modules: working, faulty, not connected or switched off\.
@@ -53,15 +31,37 @@ Newer builds being tested before one becomes the download above, newest first\.
 - Rung reads the data blocks in a TIA Portal export: each block's number and, where it is not optimized, the address of each value in it\.
 - The Siemens and Mitsubishi readings are tested against simulated controllers, not yet on real ones: check a first result on the controller itself\.
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - A finding that names a Siemens tag in quotes, or a tag with spaces in its name, is no longer refused\.
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.59.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.58.0 · 2026-12-29 · 6 features, 3 fixes</summary>
+
+#### ✨ Features
+
+- Foresight now looks for six kinds of plant problem on every run: the process, the whole line, what people changed, states the plant rarely enters, lost inputs and outputs, and one fault on many controllers\.
+- The Foresight panel lists findings under those six, each with a line that says what the last run found, that nothing was shown, or why it was not checked\.
+- Each run asks your connected Rockwell controllers whether the I/O modules their programs use are missing or faulted\.
+- The same fault on controllers that run copies of one program is told once, for all of them\.
+- Chat and a connected Claude can tell you which problem a finding shows and what the last run answered for each of the six\.
+- Program faults, security and savings keep headings of their own, and findings from before this version stand under "Not sorted" until a run sees them again\.
+
+#### 🐛 Fixes
+
+- What Foresight could not read is no longer listed as a finding; the run's own line says it instead\.
+- A finding stands under a problem only when values Rung read during that run show it\.
+- The last run stays readable while Foresight is off, also after Rung's service restarts\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.58.0)
+
+</details>
 
 <details>
 <summary>v3.57.0 · 2026-12-28 · 6 features, 6 fixes</summary>
@@ -213,24 +213,6 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **sidecar**: a reset as a connection opens is named, not raw
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.52.0)
-
-</details>
-
-<details>
-<summary>v3.51.0 · 2026-12-22 · 1 feature, 4 fixes</summary>
-
-#### ✨ Features
-
-- **consent**: a Select all box grants every listed system
-
-#### 🐛 Fixes
-
-- **desktop**: an update on Windows ends the old sidecar first
-- **meter**: a run is priced at its model's own rates
-- **foresight**: the check is told the time the run's bound leaves
-- **foresight**: a check pass gets the calls its candidate cites
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.51.0)
 
 </details>
 
