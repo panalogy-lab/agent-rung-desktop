@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.57.0, released 2026-12-28, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.57.0, released 2026-12-28, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -40,7 +40,29 @@ Released 2026-12-28\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.58.0 · 2026-12-29 · 6 features, 3 fixes</summary>
+
+#### ✨ Features
+
+- Foresight now looks for six kinds of plant problem on every run: the process, the whole line, what people changed, states the plant rarely enters, lost inputs and outputs, and one fault on many controllers\.
+- The Foresight panel lists findings under those six, each with a line that says what the last run found, that nothing was shown, or why it was not checked\.
+- Each run asks your connected Rockwell controllers whether the I/O modules their programs use are missing or faulted\.
+- The same fault on controllers that run copies of one program is told once, for all of them\.
+- Chat and a connected Claude can tell you which problem a finding shows and what the last run answered for each of the six\.
+- Program faults, security and savings keep headings of their own, and findings from before this version stand under "Not sorted" until a run sees them again\.
+
+#### 🐛 Fixes
+
+- What Foresight could not read is no longer listed as a finding; the run's own line says it instead\.
+- A finding stands under a problem only when values Rung read during that run show it\.
+- The last run stays readable while Foresight is off, also after Rung's service restarts\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.58.0)
+
+</details>
 
 ## Earlier versions
 
