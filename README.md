@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.57.0, released 2026-12-28, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.58.0, released 2026-12-29, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,44 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.57\.0
+## Download v3\.58\.0
 
-Released 2026-12-28\. The app needs an Agent Rung account to do anything\.
+Released 2026-12-29\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.57\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.57.0/Agent.Rung_3.57.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.57\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.57.0/Agent.Rung_3.57.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.57\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.57.0/Agent.Rung_3.57.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.58\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.58\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.58\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.58.0/Agent.Rung_3.58.0_x64_en-US.msi) |
 
-## What's new in v3\.57\.0
+## What's new in v3\.58\.0
 
 ### ✨ Features
-
-- Rung keeps a map of the whole plant: each controller's logic cut into its machines, what each one reads and drives, and the devices beside them\.
-- The map says what an output moves on the machine and, while Foresight is on, how often live readings showed it follow\.
-- Rockwell function block sheets are now read, in searches, in the map and in answers to "what writes this tag"\.
-- Calls in structured text are followed: Rung reads what a block or timer is given and what it writes\.
-- What a Rockwell project calls its I/O points is used to name what they are\.
-- A short document you add is read whole when the map is updated, and a longer one is searched; devices that only a document names are marked as not confirmed by the program\.
-
-### 🐛 Fixes
-
-- "What uses this tag" now goes by the logic itself, so it leaves out other tags with similar names and finds writes it used to miss\.
-- An alias and the tag it stands for are treated as one tag\.
-- A program's own tag is found by its short name, and Rung no longer calls a tag unused when its map only lacks it\.
-- A document search returns the whole passage, so the last rows of a long table are no longer cut off\.
-- A long question in chat keeps three times as much of what it has read before summarising it\.
-- Foresight can now report equipment that departs from its map; such findings were being refused\.
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.58.0 · 2026-12-29 · 6 features, 3 fixes</summary>
-
-#### ✨ Features
 
 - Foresight now looks for six kinds of plant problem on every run: the process, the whole line, what people changed, states the plant rarely enters, lost inputs and outputs, and one fault on many controllers\.
 - The Foresight panel lists findings under those six, each with a line that says what the last run found, that nothing was shown, or why it was not checked\.
@@ -54,17 +29,42 @@ Newer builds being tested before one becomes the download above, newest first\.
 - Chat and a connected Claude can tell you which problem a finding shows and what the last run answered for each of the six\.
 - Program faults, security and savings keep headings of their own, and findings from before this version stand under "Not sorted" until a run sees them again\.
 
-#### 🐛 Fixes
+### 🐛 Fixes
 
 - What Foresight could not read is no longer listed as a finding; the run's own line says it instead\.
 - A finding stands under a problem only when values Rung read during that run show it\.
 - The last run stays readable while Foresight is off, also after Rung's service restarts\.
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.58.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.57.0 · 2026-12-28 · 6 features, 6 fixes</summary>
+
+#### ✨ Features
+
+- Rung keeps a map of the whole plant: each controller's logic cut into its machines, what each one reads and drives, and the devices beside them\.
+- The map says what an output moves on the machine and, while Foresight is on, how often live readings showed it follow\.
+- Rockwell function block sheets are now read, in searches, in the map and in answers to "what writes this tag"\.
+- Calls in structured text are followed: Rung reads what a block or timer is given and what it writes\.
+- What a Rockwell project calls its I/O points is used to name what they are\.
+- A short document you add is read whole when the map is updated, and a longer one is searched; devices that only a document names are marked as not confirmed by the program\.
+
+#### 🐛 Fixes
+
+- "What uses this tag" now goes by the logic itself, so it leaves out other tags with similar names and finds writes it used to miss\.
+- An alias and the tag it stands for are treated as one tag\.
+- A program's own tag is found by its short name, and Rung no longer calls a tag unused when its map only lacks it\.
+- A document search returns the whole passage, so the last rows of a long table are no longer cut off\.
+- A long question in chat keeps three times as much of what it has read before summarising it\.
+- Foresight can now report equipment that departs from its map; such findings were being refused\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.57.0)
+
+</details>
 
 <details>
 <summary>v3.56.1 · 2026-12-25 · 0 features, 3 fixes</summary>
@@ -209,30 +209,6 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **foresight**: a check pass gets the calls its candidate cites
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.51.0)
-
-</details>
-
-<details>
-<summary>v3.50.0 · 2026-12-14 · 6 features, 5 fixes</summary>
-
-#### ✨ Features
-
-- **agent**: the modeler reads its tools' shapes from the tools
-- **agent**: preflight drops get\_rung and the scan's own rules
-- **knowledge**: the Siemens controller check scans first
-- **engine**: get\_fsm says it carries dominant\_condition\_checks
-- **agent**: the hypothesis prompt keeps rules, tools say their use
-- **engine**: the model tools say their own rules
-
-#### 🐛 Fixes
-
-- **foresight**: the engine's new names name no shell
-- **panel**: Foresight says the desktop is on another site
-- **foresight**: the desktop on another site is not this site's
-- **session**: a Foresight request reaches only its own site
-- **foresight**: a citation's detail may name its statement
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.50.0)
 
 </details>
 
