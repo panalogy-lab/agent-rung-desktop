@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.58.0, released 2026-12-29, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.58.0, released 2026-12-29, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -37,7 +37,29 @@ Released 2026-12-29\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.59.0 · 2026-12-29 · 8 features, 1 fix</summary>
+
+#### ✨ Features
+
+- Foresight now asks your connected Siemens and Mitsubishi controllers, too, whether their I/O modules and remote stations are missing or faulted\.
+- On a Siemens S7\-300 or S7\-400, Rung reads the controller's own list of racks, stations and modules: working, faulty, not connected or switched off\.
+- On a Siemens S7\-1200 or S7\-1500, Rung reads the status lists your program fills with DeviceStates or ModuleStates, found in the TIA Portal export you upload\.
+- On a Mitsubishi Q, L or iQ\-R, Rung reads the controller's own module and fuse error flags\.
+- A controller that gives no such list is named as not read, with the reason and, on Siemens, what to add to its program\.
+- Chat and a connected Claude can ask for the module list of a Siemens or Mitsubishi controller, as they already could for Rockwell\.
+- Rung reads the data blocks in a TIA Portal export: each block's number and, where it is not optimized, the address of each value in it\.
+- The Siemens and Mitsubishi readings are tested against simulated controllers, not yet on real ones: check a first result on the controller itself\.
+
+#### 🐛 Fixes
+
+- A finding that names a Siemens tag in quotes, or a tag with spaces in its name, is no longer refused\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.59.0)
+
+</details>
 
 ## Earlier versions
 
