@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.60.0, released 2026-12-31, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.60.0, released 2026-12-31, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -34,7 +34,25 @@ Released 2026-12-31\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.61.0 · 2026-12-31 · 0 features, 8 fixes</summary>
+
+#### 🐛 Fixes
+
+- After you upload a program, a tag export or an I/O list, Rung says so on that card, with any tip, instead of opening a window over the app\.
+- A question about a file you picked, a typed name or an error stays with the site it belongs to: change site and the cards start afresh\.
+- Typing a company, site or controller name now narrows the list to the names that match, a whole name included\.
+- When a file cannot be removed, the card says why and the file stays listed\.
+- When the connection drops, the app says "Rung could not be reached" instead of the browser's own error\.
+- Screen readers read the chat field by one steady name, and Foresight's panel has a single control for closing it\.
+- On Windows, a Rung installed with the setup file now updates itself without asking for an administrator\.
+- If you installed 3\.57\.0 to 3\.60\.0 with the setup file, run this version's setup file once, and if an update has asked for an administrator, have one uninstall Agent Rung first\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.61.0)
+
+</details>
 
 ## Earlier versions
 
