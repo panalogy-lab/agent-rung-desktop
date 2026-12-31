@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.60.0, released 2026-12-31, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.61.0, released 2026-12-31, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,38 +8,19 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.60\.0
+## Download v3\.61\.0
 
 Released 2026-12-31\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.60\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.60.0/Agent.Rung_3.60.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.60\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.60.0/Agent.Rung_3.60.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.60\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.60.0/Agent.Rung_3.60.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.61\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.61\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.61\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_x64_en-US.msi) |
 
-## What's new in v3\.60\.0
-
-### ✨ Features
-
-- Rung on the web and Rung on this computer now show the same conversation: open a chat, start one or ask a question in either, and the other shows it at once, with its progress and its answer\.
-- Opened later, Rung starts on the chat you last had open, on either\.
-- What you typed or attached but had not sent stays with the chat you wrote it in\.
+## What's new in v3\.61\.0
 
 ### 🐛 Fixes
-
-- A chat opens at its latest messages\.
-- Rung no longer says an untouched Rockwell controller runs logic that differs from its file when the controller lists certain add\-on instructions\.
-- Foresight's line about its last run no longer names the AI model\.
-
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.61.0 · 2026-12-31 · 0 features, 8 fixes</summary>
-
-#### 🐛 Fixes
 
 - After you upload a program, a tag export or an I/O list, Rung says so on that card, with any tip, instead of opening a window over the app\.
 - A question about a file you picked, a typed name or an error stays with the site it belongs to: change site and the cards start afresh\.
@@ -50,11 +31,30 @@ Newer builds being tested before one becomes the download above, newest first\.
 - On Windows, a Rung installed with the setup file now updates itself without asking for an administrator\.
 - If you installed 3\.57\.0 to 3\.60\.0 with the setup file, run this version's setup file once, and if an update has asked for an administrator, have one uninstall Agent Rung first\.
 
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.61.0)
+## In testing
 
-</details>
+No newer build is in testing right now\.
 
 ## Earlier versions
+
+<details>
+<summary>v3.60.0 · 2026-12-31 · 3 features, 3 fixes</summary>
+
+#### ✨ Features
+
+- Rung on the web and Rung on this computer now show the same conversation: open a chat, start one or ask a question in either, and the other shows it at once, with its progress and its answer\.
+- Opened later, Rung starts on the chat you last had open, on either\.
+- What you typed or attached but had not sent stays with the chat you wrote it in\.
+
+#### 🐛 Fixes
+
+- A chat opens at its latest messages\.
+- Rung no longer says an untouched Rockwell controller runs logic that differs from its file when the controller lists certain add\-on instructions\.
+- Foresight's line about its last run no longer names the AI model\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.60.0)
+
+</details>
 
 <details>
 <summary>v3.59.0 · 2026-12-29 · 8 features, 1 fix</summary>
@@ -212,28 +212,6 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **scan**: a PLC with no mode is asked, its faults not read
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.54.0)
-
-</details>
-
-<details>
-<summary>v3.53.0 · 2026-12-22 · 2 features, 7 fixes</summary>
-
-#### ✨ Features
-
-- **engine**: a new socket gets the writes still waiting
-- **relay**: \-\-reads\-only, \-\-connect\-only, \-\-sidecar\-log, secret
-
-#### 🐛 Fixes
-
-- **engine**: a rig's own force is no longer a PLC force
-- **web**: only a refused sign\-in signs the user out
-- **sidecar**: a turn the AI service refused says why
-- **sidecar**: guard every request on the lab's controller list
-- **relay**: \-\-connect\-only bounds every call naming an address
-- **relay**: a timing capture and the logic signature are reads
-- **relay**: \-\-connect\-only lists loopback for the rehearsal
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.53.0)
 
 </details>
 
