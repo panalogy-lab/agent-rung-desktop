@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.59.0, released 2026-12-29, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.59.0, released 2026-12-29, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -37,7 +37,26 @@ Released 2026-12-29\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.60.0 · 2026-12-31 · 3 features, 3 fixes</summary>
+
+#### ✨ Features
+
+- Rung on the web and Rung on this computer now show the same conversation: open a chat, start one or ask a question in either, and the other shows it at once, with its progress and its answer\.
+- Opened later, Rung starts on the chat you last had open, on either\.
+- What you typed or attached but had not sent stays with the chat you wrote it in\.
+
+#### 🐛 Fixes
+
+- A chat opens at its latest messages\.
+- Rung no longer says an untouched Rockwell controller runs logic that differs from its file when the controller lists certain add\-on instructions\.
+- Foresight's line about its last run no longer names the AI model\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.60.0)
+
+</details>
 
 ## Earlier versions
 
