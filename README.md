@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.61.0, released 2026-12-31, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.61.0, released 2026-12-31, 1 version in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -33,7 +33,20 @@ Released 2026-12-31\. The app needs an Agent Rung account to do anything\.
 
 ## In testing
 
-No newer build is in testing right now\.
+Newer builds being tested before one becomes the download above, newest first\.
+
+<details>
+<summary>v3.61.1 · 2027-01-01 · 0 features, 3 fixes</summary>
+
+#### 🐛 Fixes
+
+- A controller that stops answering now turns red within about half a minute whatever Rung is doing, also while the chat is answering or the controllers' panel is closed, and turns green again by itself when it returns\.
+- One silent controller no longer holds up reading the others\.
+- In the browser, the PLCs light at the top and Advisory Mode now follow the controllers themselves: when the only controller stops answering or is switched out, the light goes out there too\.
+
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.61.1)
+
+</details>
 
 ## Earlier versions
 
