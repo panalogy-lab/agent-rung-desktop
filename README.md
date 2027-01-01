@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/whats-new-dark.svg">
-  <img alt="Agent Rung desktop v3.61.0, released 2026-12-31, 1 version in testing" src="assets/whats-new-light.svg" width="880">
+  <img alt="Agent Rung desktop v3.61.1, released 2027-01-01, 0 versions in testing" src="assets/whats-new-light.svg" width="880">
 </picture>
 
 # Agent Rung desktop releases
@@ -8,19 +8,34 @@
 Installers for the Agent Rung desktop app, and the update feed
 \(`latest.json`\) that installed apps read to update themselves\.
 
-## Download v3\.61\.0
+## Download v3\.61\.1
 
-Released 2026-12-31\. The app needs an Agent Rung account to do anything\.
+Released 2027-01-01\. The app needs an Agent Rung account to do anything\.
 
 | Platform | Installer |
 | --- | --- |
-| macOS · Apple silicon | [Agent\.Rung\_3\.61\.0\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_aarch64.dmg) |
-| Windows · installer | [Agent\.Rung\_3\.61\.0\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_x64-setup.exe) |
-| Windows · MSI | [Agent\.Rung\_3\.61\.0\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.0/Agent.Rung_3.61.0_x64_en-US.msi) |
+| macOS · Apple silicon | [Agent\.Rung\_3\.61\.1\_aarch64\.dmg](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.1/Agent.Rung_3.61.1_aarch64.dmg) |
+| Windows · installer | [Agent\.Rung\_3\.61\.1\_x64\-setup\.exe](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.1/Agent.Rung_3.61.1_x64-setup.exe) |
+| Windows · MSI | [Agent\.Rung\_3\.61\.1\_x64\_en\-US\.msi](https://github.com/panalogy-lab/agent-rung-desktop/releases/download/v3.61.1/Agent.Rung_3.61.1_x64_en-US.msi) |
 
-## What's new in v3\.61\.0
+## What's new in v3\.61\.1
 
 ### 🐛 Fixes
+
+- A controller that stops answering now turns red within about half a minute whatever Rung is doing, also while the chat is answering or the controllers' panel is closed, and turns green again by itself when it returns\.
+- One silent controller no longer holds up reading the others\.
+- In the browser, the PLCs light at the top and Advisory Mode now follow the controllers themselves: when the only controller stops answering or is switched out, the light goes out there too\.
+
+## In testing
+
+No newer build is in testing right now\.
+
+## Earlier versions
+
+<details>
+<summary>v3.61.0 · 2026-12-31 · 0 features, 8 fixes</summary>
+
+#### 🐛 Fixes
 
 - After you upload a program, a tag export or an I/O list, Rung says so on that card, with any tip, instead of opening a window over the app\.
 - A question about a file you picked, a typed name or an error stays with the site it belongs to: change site and the cards start afresh\.
@@ -31,24 +46,9 @@ Released 2026-12-31\. The app needs an Agent Rung account to do anything\.
 - On Windows, a Rung installed with the setup file now updates itself without asking for an administrator\.
 - If you installed 3\.57\.0 to 3\.60\.0 with the setup file, run this version's setup file once, and if an update has asked for an administrator, have one uninstall Agent Rung first\.
 
-## In testing
-
-Newer builds being tested before one becomes the download above, newest first\.
-
-<details>
-<summary>v3.61.1 · 2027-01-01 · 0 features, 3 fixes</summary>
-
-#### 🐛 Fixes
-
-- A controller that stops answering now turns red within about half a minute whatever Rung is doing, also while the chat is answering or the controllers' panel is closed, and turns green again by itself when it returns\.
-- One silent controller no longer holds up reading the others\.
-- In the browser, the PLCs light at the top and Advisory Mode now follow the controllers themselves: when the only controller stops answering or is switched out, the light goes out there too\.
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.61.1)
+[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.61.0)
 
 </details>
-
-## Earlier versions
 
 <details>
 <summary>v3.60.0 · 2026-12-31 · 3 features, 3 fixes</summary>
@@ -203,28 +203,6 @@ Newer builds being tested before one becomes the download above, newest first\.
 - **desktop**: no file turns a stand\-in PLC on
 
 [Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.55.0)
-
-</details>
-
-<details>
-<summary>v3.54.0 · 2026-12-23 · 4 features, 5 fixes</summary>
-
-#### ✨ Features
-
-- **io\-list**: Rung reads workbooks itself, bounded
-- **rag**: Rung reads PDFs itself, within limits
-- **foresight**: a run is told what missed means
-- **scan**: a PLC with no mode is asked, put back
-
-#### 🐛 Fixes
-
-- **chat**: no message freezes or empties a page
-- **foresight**: a missed scan is no change
-- **preflight**: faults null is not read, mode fault is a fail
-- **foresight**: a scan that read nothing new wakes no run
-- **scan**: a PLC with no mode is asked, its faults not read
-
-[Release page and every file](https://github.com/panalogy-lab/agent-rung-desktop/releases/tag/v3.54.0)
 
 </details>
 
